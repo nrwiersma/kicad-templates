@@ -1,0 +1,103 @@
+<html>
+  <head>
+    <title>JLCPCB 4L 1oz JLC04161H-7628</title>
+  </head>
+  <body>
+    <h1>JLCPCB 4L 1oz: JLC04161H-7628</h1>
+
+    <p>
+      KiCad template for JLCPCB's 4-layer stackup JLC04161H-7628: 1oz outer / 0.5oz inner copper, 1.6mm, with JLCPCB's minimum design rules.
+    </p>
+
+    <h2>Key Features</h2>
+    <ul>
+      <li>Fixed <strong>4-layer stackup JLC04161H-7628</strong>, 1.6166 mm total thickness</li>
+      <li>Board setup constraints set to <strong>JLCPCB's minimum thresholds</strong></li>
+      <li>Custom DRC rules for tracks, vias, holes, annular ring and pad clearances</li>
+      <li>Silkscreen and copper text tuned to <strong>pass fab tolerances</strong></li>
+      <li><code>Default</code> net class sized for JLCPCB's standard process</li>
+    </ul>
+
+    <h2>Stackup</h2>
+    <table border="1" cellpadding="5" cellspacing="0">
+      <tr><th>Layer</th><th>Material</th><th>Thickness</th><th>&epsilon;r</th></tr>
+      <tr><td>Top mask</td><td>Liquid ink</td><td>0.0152 mm</td><td>3.8</td></tr>
+      <tr><td>Top Cu</td><td>Cu</td><td>0.035 mm</td><td></td></tr>
+      <tr><td>Prepreg 7628</td><td>FR4</td><td>0.2104 mm</td><td>4.4</td></tr>
+      <tr><td>In1 Cu</td><td>Cu</td><td>0.0152 mm</td><td></td></tr>
+      <tr><td>Core</td><td>FR4</td><td>1.065 mm</td><td>4.6</td></tr>
+      <tr><td>In2 Cu</td><td>Cu</td><td>0.0152 mm</td><td></td></tr>
+      <tr><td>Prepreg 7628</td><td>FR4</td><td>0.2104 mm</td><td>4.4</td></tr>
+      <tr><td>Bottom Cu</td><td>Cu</td><td>0.035 mm</td><td></td></tr>
+      <tr><td>Bottom mask</td><td>Liquid ink</td><td>0.0152 mm</td><td>3.8</td></tr>
+    </table>
+    <p><strong>Total thickness</strong>: 1.6166 mm</p>
+    <p>Dielectric constants and mask coating are from JLCPCB's impedance control stackups, so KiCad's impedance calculations match JLCPCB's.</p>
+
+    <h2>Board Setup Constraints</h2>
+    <table border="1" cellpadding="5" cellspacing="0">
+      <tr><th>Parameter</th><th>Value</th></tr>
+      <tr><td>Minimum clearance</td><td>0.1 mm</td></tr>
+      <tr><td>Minimum track width</td><td>0.1 mm</td></tr>
+      <tr><td>Minimum connection width</td><td>0.1 mm</td></tr>
+      <tr><td>Minimum annular width</td><td>0.05 mm</td></tr>
+      <tr><td>Minimum via diameter</td><td>0.25 mm</td></tr>
+      <tr><td>Copper to hole clearance</td><td>0.2 mm</td></tr>
+      <tr><td>Copper to edge clearance</td><td>0.2 mm</td></tr>
+      <tr><td>Minimum through hole</td><td>0.15 mm</td></tr>
+      <tr><td>Hole to hole clearance</td><td>0.2 mm</td></tr>
+      <tr><td>Silkscreen to item</td><td>0.15 mm</td></tr>
+      <tr><td>Minimum text height</td><td>1 mm</td></tr>
+      <tr><td>Minimum text thickness</td><td>0.15 mm</td></tr>
+    </table>
+
+    <h2>Custom DRC Rules</h2>
+    <table border="1" cellpadding="5" cellspacing="0">
+      <tr><th>Rule</th><th>Value</th></tr>
+      <tr><td>Track width / spacing (outer)</td><td>0.1 mm</td></tr>
+      <tr><td>Track width / spacing (inner)</td><td>0.09 mm</td></tr>
+      <tr><td>Trace to outline</td><td>0.2 mm</td></tr>
+      <tr><td>Drill hole size</td><td>0.15 mm - 6.3 mm</td></tr>
+      <tr><td>Via hole / diameter</td><td>0.15 mm / 0.25 mm</td></tr>
+      <tr><td>Non-plated hole minimum</td><td>0.5 mm</td></tr>
+      <tr><td>Castellated hole minimum</td><td>0.5 mm</td></tr>
+      <tr><td>PTH annular ring</td><td>0.15 mm</td></tr>
+      <tr><td>Hole to hole (different nets)</td><td>0.2 mm</td></tr>
+      <tr><td>Pad hole to pad hole</td><td>0.45 mm</td></tr>
+      <tr><td>Via to track (hole clearance)</td><td>0.2 mm</td></tr>
+      <tr><td>Via to via, same net (hole to hole)</td><td>0.2 mm</td></tr>
+      <tr><td>SMD pad to pad (different nets)</td><td>0.15 mm</td></tr>
+      <tr><td>NPTH to track</td><td>0.2 mm</td></tr>
+      <tr><td>PTH to track</td><td>0.28 mm</td></tr>
+      <tr><td>Pad to track</td><td>0.1 mm</td></tr>
+    </table>
+
+    <h2>Net Classes: <code>Default</code></h2>
+    <table border="1" cellpadding="5" cellspacing="0">
+      <tr><th>Property</th><th>Value</th></tr>
+      <tr><td>Clearance</td><td>0.2 mm</td></tr>
+      <tr><td>Track width</td><td>0.15 mm</td></tr>
+      <tr><td>Via size</td><td>0.5 mm</td></tr>
+      <tr><td>Via hole</td><td>0.2 mm</td></tr>
+      <tr><td>uVia size</td><td>0.25 mm</td></tr>
+      <tr><td>uVia hole</td><td>0.15 mm</td></tr>
+      <tr><td>DiffPair width</td><td>0.15 mm</td></tr>
+      <tr><td>DiffPair gap</td><td>0.15 mm</td></tr>
+    </table>
+
+    <h2>Text &amp; Graphics Defaults</h2>
+    <table border="1" cellpadding="5" cellspacing="0">
+      <tr><th>Layer</th><th>Line Thickness</th><th>Text Height</th><th>Text Width</th><th>Text Thickness</th></tr>
+      <tr><td>Silk</td><td>0.15 mm</td><td>1 mm</td><td>1 mm</td><td>0.15 mm</td></tr>
+      <tr><td>Copper</td><td>0.2 mm</td><td>1.5 mm</td><td>1.5 mm</td><td>0.3 mm</td></tr>
+    </table>
+
+    <h2>Notes</h2>
+    <ul>
+      <li>No surface finish, mask or stencil settings are enforced; set them at Gerber export.</li>
+      <li>Rules use JLCPCB's absolute minimums; the drill and via limits may add cost at JLCPCB.</li>
+    </ul>
+
+    <p>Template repository: <a href="https://github.com/nrwiersma/kicad-templates">https://github.com/nrwiersma/kicad-templates</a></p>
+  </body>
+</html>

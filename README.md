@@ -23,9 +23,39 @@ Each template has its own README with the stackup, constraints and rules.
 
 ## Installation
 
-Install through KiCad's Plugin and Content Manager as a custom repository package (`metadata.json`), then create a project via **File → New Project from Template**.
+Requires KiCad 10.
 
-Alternatively, copy a folder from `templates/` into KiCad's user templates directory.
+### Plugin and Content Manager (recommended)
+
+1. In KiCad, open **Plugin and Content Manager** and click **Manage…**.
+2. Add this repository URL with **+**, then save:
+
+   ```
+   https://raw.githubusercontent.com/nrwiersma/kicad-templates/pcm/repository.json
+   ```
+
+3. Select **nrwiersma KiCad templates** in the repository list, find **KiCad template collection**, click **Install**, then **Apply Pending Changes**.
+4. Restart KiCad.
+
+### From a release file
+
+Download `kicad-templates-<version>.zip` from the [releases](https://github.com/nrwiersma/kicad-templates/releases) page, then in the Plugin and Content Manager choose **Install from File…** and select it.
+
+### Manually
+
+Copy a folder from `templates/` into KiCad's user templates directory.
+
+### Usage
+
+Create a project via **File → New Project from Template** and pick one of the templates.
+
+## Releasing
+
+Push a version tag; the release workflow builds the package, creates the GitHub release and updates the `pcm` branch that serves the repository files.
+
+```
+git tag v0.1.0 && git push origin v0.1.0
+```
 
 ## Notes
 
