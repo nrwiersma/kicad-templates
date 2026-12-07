@@ -51,11 +51,7 @@ Create a project via **File → New Project from Template** and pick one of the 
 
 ## Releasing
 
-Push a version tag; the release workflow builds the package, creates the GitHub release and updates the `pcm` branch that serves the repository files.
-
-```
-git tag v0.1.0 && git push origin v0.1.0
-```
+Publish a GitHub release with a `v`-prefixed tag (e.g. `v0.1.0`). The release workflow builds the package, attaches the zip to the release and updates the `pcm` branch that serves the repository files.
 
 ## Notes
 
