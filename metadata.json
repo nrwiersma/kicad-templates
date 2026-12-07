@@ -1,0 +1,30 @@
+{
+  "$schema": "https://go.kicad.org/pcm/schemas/v1",
+  "name": "KiCad template collection",
+  "description": "KiCad templates optimized for PCB manufacturing services and home fabrication.",
+  "description_full": "A collection of KiCad PCB templates optimized for PCB manufacturing services. Templates include preconfigured design rules and stackups to meet specific manufacturing requirements, commercial specifications, and DIY capabilities.",
+  "identifier": "com.github.nrwiersma.kicad-templates",
+  "type": "library",
+  "author": {
+    "name": "Nicholas Wiersma",
+    "contact": {
+      "github": "https://github.com/nrwiersma"
+    }
+  },
+  "license": "MIT",
+  "resources": {
+    "homepage": "https://github.com/nrwiersma/kicad-templates"
+  },
+  "tags": [
+    "library",
+    "pcb",
+    "template"
+  ],
+  "versions": [
+    {
+      "version": "0.1.0",
+      "status": "stable",
+      "kicad_version": "10.0"
+    }
+  ]
+}
