@@ -44,7 +44,7 @@ jq --argjson nv "$new_version" --argjson old "$old_versions" \
 
 packages_sha256="$(shasum -a 256 "$pcm_dir/packages.json" | cut -d' ' -f1)"
 now_epoch="$(date -u +%s)"
-now_utc="$(date -u +%Y-%m-%dT%H:%M:%SZ)"
+now_utc="$(date -u '+%Y-%m-%d %H:%M:%S')"
 raw="https://raw.githubusercontent.com/${repo}/pcm"
 
 jq -n --arg url "${raw}/packages.json" --arg sha "$packages_sha256" \
