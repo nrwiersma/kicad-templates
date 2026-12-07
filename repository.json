@@ -1,0 +1,16 @@
+{
+  "$schema": "https://gitlab.com/kicad/code/kicad/-/raw/master/kicad/pcm/schemas/pcm.v1.schema.json#/definitions/Repository",
+  "name": "nrwiersma KiCad templates",
+  "maintainer": {
+    "name": "Nicholas Wiersma",
+    "contact": {
+      "github": "https://github.com/nrwiersma"
+    }
+  },
+  "packages": {
+    "url": "https://raw.githubusercontent.com/nrwiersma/kicad-templates/pcm/packages.json",
+    "sha256": "bd5ac1b692d665256d3033c7916293ebdc06c72aa5601d4672bec5dff2d97125",
+    "update_timestamp": 1796664164,
+    "update_time_utc": "2026-12-07T17:22:44Z"
+  }
+}

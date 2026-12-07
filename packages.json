@@ -1,0 +1,38 @@
+{
+  "packages": [
+    {
+      "$schema": "https://go.kicad.org/pcm/schemas/v1",
+      "name": "KiCad template collection",
+      "description": "KiCad project templates with JLCPCB stackups.",
+      "description_full": "A collection of KiCad project templates for JLCPCB. Each template includes a stackup matching a JLCPCB build (2-layer 1oz, and 4-layer 1oz JLC04161H-3313 and JLC04161H-7628), board setup constraints and custom DRC rules set to JLCPCB's minimum capabilities, and default net class and text settings.",
+      "identifier": "com.github.nrwiersma.kicad-templates",
+      "type": "library",
+      "author": {
+        "name": "Nicholas Wiersma",
+        "contact": {
+          "github": "https://github.com/nrwiersma"
+        }
+      },
+      "license": "MIT",
+      "resources": {
+        "homepage": "https://github.com/nrwiersma/kicad-templates"
+      },
+      "tags": [
+        "library",
+        "pcb",
+        "template"
+      ],
+      "versions": [
+        {
+          "version": "0.1.0",
+          "status": "stable",
+          "kicad_version": "10.0",
+          "download_url": "https://github.com/nrwiersma/kicad-templates/releases/download/v0.1.0/kicad-templates-0.1.0.zip",
+          "download_sha256": "25afc80fa936e52c1332298c19de72d351c490381453415c7a46cf94f03d892d",
+          "download_size": 37451,
+          "install_size": 118330
+        }
+      ]
+    }
+  ]
+}
