@@ -59,7 +59,7 @@
 				(type "core")
 				(thickness 1.5162)
 				(material "FR4")
-				(epsilon_r 4.6)
+				(epsilon_r 4.5)
 				(loss_tangent 0.02)
 			)
 			(layer "B.Cu"

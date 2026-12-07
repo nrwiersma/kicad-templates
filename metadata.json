@@ -1,8 +1,8 @@
 {
   "$schema": "https://go.kicad.org/pcm/schemas/v1",
   "name": "KiCad template collection",
-  "description": "KiCad templates optimized for PCB manufacturing services and home fabrication.",
-  "description_full": "A collection of KiCad PCB templates optimized for PCB manufacturing services. Templates include preconfigured design rules and stackups to meet specific manufacturing requirements, commercial specifications, and DIY capabilities.",
+  "description": "KiCad project templates with JLCPCB stackups.",
+  "description_full": "A collection of KiCad project templates for JLCPCB. Each template includes a stackup matching a JLCPCB build (2-layer 1oz, and 4-layer 1oz JLC04161H-3313 and JLC04161H-7628), board setup constraints and custom DRC rules set to JLCPCB's minimum capabilities, and default net class and text settings.",
   "identifier": "com.github.nrwiersma.kicad-templates",
   "type": "library",
   "author": {
