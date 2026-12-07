@@ -9,8 +9,8 @@
   },
   "packages": {
     "url": "https://raw.githubusercontent.com/nrwiersma/kicad-templates/pcm/packages.json",
-    "sha256": "bd5ac1b692d665256d3033c7916293ebdc06c72aa5601d4672bec5dff2d97125",
-    "update_timestamp": 1796664164,
-    "update_time_utc": "2026-12-07T17:22:44Z"
+    "sha256": "d6ef6744b63ce2f6754c251049ac5560f138fb947dc443d0360ab56fbfc8d26f",
+    "update_timestamp": 1796664453,
+    "update_time_utc": "2026-12-07 17:27:33"
   }
 }

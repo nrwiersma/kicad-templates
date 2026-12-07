@@ -24,6 +24,15 @@
       ],
       "versions": [
         {
+          "version": "0.1.1",
+          "status": "stable",
+          "kicad_version": "10.0",
+          "download_url": "https://github.com/nrwiersma/kicad-templates/releases/download/v0.1.1/kicad-templates-0.1.1.zip",
+          "download_sha256": "1432e4a1e046e8ff6cc300eb8a0acad22265596b8d0dac7ad468dfa3c3cce4d2",
+          "download_size": 37451,
+          "install_size": 118330
+        },
+        {
           "version": "0.1.0",
           "status": "stable",
           "kicad_version": "10.0",
